@@ -473,17 +473,17 @@ public class AttributeExample : MonoBehaviour
     [ValidateInput("IsNotNull")]
     public GameObject obj;
 
-    [ValidateInput("IsGreaterThanZero", "foo must be 0 or greater.")]
-    public int foo;
+    [ValidateInput("IsZeroOrGreater", "foo must be 0 or greater.")]
+    public int foo = -1;
 
     private bool IsNotNull(GameObject go)
     {
         return go != null;
     }
 
-    private bool IsGreaterThanZero(int a)
+    private bool IsZeroOrGreater(int a)
     {
-        return a > 0;
+        return a >= 0;
     }
 }
 ```
