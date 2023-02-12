@@ -16,7 +16,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/ReadOnly.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/ReadOnly.png" width="600">
 
 ### Button
 
@@ -40,7 +40,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Button.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Button.png" width="600">
 
 ### PropertyOrder
 
@@ -61,7 +61,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/PropertyOrder.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/PropertyOrder.png" width="600">
 
 ### ShowInInspector
 
@@ -85,7 +85,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/ShowInInspector.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/ShowInInspector.png" width="600">
 
 ### OnValueChanged
 
@@ -118,7 +118,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HideMonoScript.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HideMonoScript.png" width="600">
 
 ### DisableLucidEditor
 
@@ -134,7 +134,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/DisableLucidEditor.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/DisableLucidEditor.png" width="600">
 
 ## Decorations
 
@@ -152,7 +152,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Blockquote.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Blockquote.png" width="600">
 
 ### TitleHeader
 
@@ -168,7 +168,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/TitleHeader.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/TitleHeader.png" width="600">
 
 ### SectionHeader
 
@@ -184,7 +184,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/SectionHeader.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/SectionHeader.png" width="600">
 
 ### HorizontalLine
 
@@ -203,7 +203,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HorizontalLine.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HorizontalLine.png" width="600">
 
 ### GUIColor
 
@@ -218,7 +218,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/GUIColor.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/GUIColor.png" width="600">
 
 ### Indent
 
@@ -233,7 +233,7 @@ public class AttributeExample : MonoBehaviour
     [Indent(3)] public Vector3 baz;
 }
 ```
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Indent.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Indent.png" width="600">
 
 ### HideLabel
 
@@ -248,7 +248,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HideLabel.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HideLabel.png" width="600">
 
 ### LabelText
 
@@ -263,7 +263,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/LabelText.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/LabelText.png" width="600">
 
 ### LabelWidth
 
@@ -278,7 +278,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/LabelWidth.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/LabelWidth.png" width="600">
 
 ### HelpBox
 
@@ -293,7 +293,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HelpBox.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HelpBox.png" width="600">
 
 ### HelpBoxIf
 
@@ -312,7 +312,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HelpBoxIf.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HelpBoxIf.png" width="600">
 
 ## Conditions
 
@@ -338,7 +338,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/ShowIf.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/ShowIf.png" width="600">
 
 ### HideIf
 
@@ -362,7 +362,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HideIf.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HideIf.png" width="600">
 
 ### EnableIf
 
@@ -386,7 +386,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/EnableIf.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/EnableIf.png" width="600">
 
 ### DisableIf
 
@@ -410,7 +410,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/DisableIf.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/DisableIf.png" width="600">
 
 ### DisableInPlayMode
 
@@ -425,7 +425,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/DisableInPlayMode.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/DisableInPlayMode.png" width="600">
 
 ### DisableInEditMode
 
@@ -440,7 +440,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/DisableInEditMode.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/DisableInEditMode.png" width="600">
 
 ## Validation
 
@@ -460,7 +460,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Required.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Required.png" width="600">
 
 ### ValidateInput
 
@@ -488,7 +488,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/ValidateInput.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/ValidateInput.png" width="600">
 
 ## Groups
 
@@ -505,7 +505,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Group.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/Group.png" width="600">
 
 ### BoxGroup
 
@@ -520,7 +520,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/BoxGroup.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/BoxGroup.png" width="600">
 
 ### FoldoutGroup
 
@@ -535,7 +535,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/FoldoutGroup.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/FoldoutGroup.png" width="600">
 
 ### TabGroup
 
@@ -551,7 +551,7 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/TabGroup.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/TabGroup.png" width="600">
 
 ### HorizontalGroup
 
@@ -567,4 +567,4 @@ public class AttributeExample : MonoBehaviour
 }
 ```
 
-<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HorizontalGroup.png" width="400">
+<img src="https://github.com/AnnulusGames/LucidEditor/blob/main/Assets/LucidEditor/Documentation~/Attributes/HorizontalGroup.png" width="600">
